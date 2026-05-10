@@ -1,0 +1,14 @@
+date,topic,problem_name,difficulty,status,first_attempt_solved,time_minutes,notes,leetcode_number,revision_needed
+2025-08-01,Arrays,Two Sum,Easy,Solved,Yes,12,Classic hash map pattern,1,No
+2025-08-01,Arrays,Best Time to Buy Stock,Easy,Solved,Yes,10,Sliding window minimum tracking,121,No
+2025-08-02,Strings,Valid Anagram,Easy,Solved,Yes,8,Frequency count array,242,No
+2025-08-02,Strings,Valid Palindrome,Easy,Solved,Yes,10,Two pointer approach,125,No
+2025-08-03,Arrays,Contains Duplicate,Easy,Solved,Yes,7,Hash set membership check,217,No
+2025-08-03,Arrays,Maximum Subarray,Medium,Solved,No,25,Kadane's algorithm - needed hint,53,Yes
+2025-08-04,Two Pointers,Valid Palindrome II,Easy,Solved,Yes,15,Remove one char variant,680,No
+2025-08-05,Sliding Window,Longest Substring Without Repeating,Medium,Solved,Yes,20,Sliding window + set,3,No
+2025-08-06,Arrays,Product of Array Except Self,Medium,Solved,No,30,Prefix-suffix product - tricky,238,Yes
+2025-08-07,Binary Search,Binary Search,Easy,Solved,Yes,8,Standard template,704,No
+2025-08-08,Trees,Maximum Depth of Binary Tree,Easy,Solved,Yes,10,DFS recursive,104,No
+2025-08-09,Trees,Invert Binary Tree,Easy,Solved,Yes,8,Simple swap recursive,226,No
+2025-08-10,Dynamic Prog.,Climbing Stairs,Easy,Solved,Yes,12,Fibonacci DP pattern,70,No
